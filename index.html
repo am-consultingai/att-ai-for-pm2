@@ -132,6 +132,13 @@ body.lock{overflow:hidden}
 .pr h4{font-size:17px;margin-bottom:4px}
 .pr .dur{display:block;font-family:var(--mono);font-size:12px;color:var(--cyan);margin-bottom:8px}
 .pr p{font-size:14px;color:var(--s2);line-height:1.5}
+.pr p b,.ob b{color:#fff;font-weight:600}
+.threads{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.threads>div{background:var(--tile);border:1px solid var(--line);border-left:3px solid #818cf8;border-radius:12px;padding:14px 16px}
+.threads .tt{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#c7d2fe;margin-bottom:6px}
+.threads p{font-size:15px;color:var(--s2);line-height:1.6}
+.threads p b{color:#fff;font-weight:600}
+@media(max-width:760px){.threads{grid-template-columns:1fr}}
 @media(max-width:760px){.prac{grid-template-columns:1fr}.prac::before{display:none}}
 .chain{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:8px}
 .ch{background:var(--tile);border:1px solid var(--line);border-top:3px solid var(--c,var(--cyan));border-radius:12px;padding:12px 12px 14px;position:relative}
@@ -219,7 +226,7 @@ footer{color:var(--s4)}
     <div class="g warn"><b>~30%</b><p>of the "direct quotes" an AI pulled from customer interviews were wrong or not in the source.</p><span class="src">Teresa Torres, Product Talk, Oct 2025</span></div>
     <div class="g you"><b>Judgement</b><p>is yours to own. The more people trust AI, the less they question its output. So your focus moves to the right problem, real evidence, clear trade-offs and the check before every hand-off.</p><span class="src">Microsoft Research &amp; Carnegie Mellon, 2025</span></div>
   </div>
-  <p class="sub" style="margin-top:22px">The product standards you know did not change. <b>What changed is who reads your work, and how fast it gets acted on.</b></p>
+  <p class="sub" style="margin-top:22px">The <b>industry standards</b> you know did not change. What changed is <b>who reads your work, and how fast it gets acted on.</b></p>
 </section>
 
 <section class="sec" id="role">
@@ -294,7 +301,7 @@ footer{color:var(--s4)}
     </div>
   </div>
   <div class="role-txt reveal">
-    <p>As the product manager, you decide what is worth building and why, and you stay accountable for that decision from the first signal to the measured outcome. You turn customer, market and business signals into evidence-weighted problems, and test the riskiest assumptions cheaply. You define the problem, the outcome, the non-goals and testable success criteria in a short, living document. You break that intent into Features and stories that keep their purpose and their link to the strategy. You sequence the work against value, cost of delay and capacity, and you explain the trade-offs. After release, you measure the result, and it becomes your next signal. <b>With AI, your value moves from writing documents to judgement.</b></p>
+    <p>As the product manager, you decide what is worth building and why, and you stay accountable for that decision from the first signal to the measured outcome. You turn customer, market and business signals into evidence-weighted problems, and test the riskiest assumptions cheaply. You define the problem, the outcome, the non-goals and testable success criteria in a short, living document. You break that intent into Features and stories that keep their purpose and their link to the strategy. You sequence the work against value, cost of delay and capacity, and you explain the trade-offs. After release, you measure the result, and it becomes your next signal. At every hand-off, you keep a <b>human in the loop</b>. <b>With AI, your value moves from writing documents to judgement.</b></p>
     <div class="qs">
       <div><b>What's true</b>What the data, the tests and the sources actually show, not what the AI summary says.</div>
       <div><b>What matters</b>Which problem, which outcome, which bet, given the strategy and the capacity.</div>
@@ -306,7 +313,7 @@ footer{color:var(--s4)}
 <section class="sec" id="topics">
   <div class="eyebrow">The four topics</div>
   <h2>Four topics, built on your agendas</h2>
-  <p class="sub">The industry standard for each one in a short alignment, not "Product 101". Then what AI changes, the traps, and the check you apply. Click a topic to open it.</p>
+  <p class="sub">The <b>industry standard</b> for each one in a short alignment, not "Product 101". Then what AI changes, the traps, and the check you apply. Click a topic to open it.</p>
   <div class="reveal">
   <div class="mgrid">
     <button class="mcard" data-open="m1" style="--c:var(--p1)"><span class="mn">1</span><span class="mt">Product Requirements</span><span class="ms">A short PRD that people and agents can act on</span><span class="mf"><span class="pill">Define</span></span><span class="go">Open the topic →</span></button>
@@ -370,20 +377,27 @@ footer{color:var(--s4)}
   <h2>Short theory, then you build. Every block.</h2>
   <p class="sub">Every block follows the same rhythm, and every task picks up the file the last one produced.</p>
   <div class="prac reveal">
-    <div class="pr"><div class="ic">1</div><h4>Show</h4><span class="dur">~15 min</span><p>The standard for this topic in a few minutes, then a live demo in M365 Copilot or VS Code</p></div>
+    <div class="pr"><div class="ic">1</div><h4>Show</h4><span class="dur">~15 min</span><p>The <b>industry standard</b> for this topic in a few minutes, then a live demo in M365 Copilot or VS Code</p></div>
     <div class="pr"><div class="ic">2</div><h4>Do</h4><span class="dur">35–45 min</span><p>You do the same on the shared case, in your own workspace</p></div>
-    <div class="pr"><div class="ic">3</div><h4>Check</h4><span class="dur">~5 min</span><p>You apply the topic's human check to your own output before it moves on</p></div>
+    <div class="pr"><div class="ic">3</div><h4>Check</h4><span class="dur">~5 min</span><p><b>Human in the loop:</b> you apply the topic's check to your own output before it moves on</p></div>
+  </div>
+  <div class="panel reveal">
+    <h3>Two threads through every block</h3>
+    <div class="threads">
+      <div><b class="tt">Context engineering</b><p>Give Copilot the right context, so it doesn't guess. M365 Copilot turns your meetings, mail and files into a file that VS Code reads, and an instructions file carries your team's standard into every answer. <b>No more copy and paste.</b></p></div>
+      <div><b class="tt">Builder mindset</b><p>You won't build tools. You'll understand how Copilot works with files, instructions and prompt files, so you get better output from it, and <b>package what works</b> for your team.</p></div>
+    </div>
   </div>
   <div class="panel reveal">
     <h3>One case, end to end</h3>
     <p class="one">Everyone works on the same realistic telecom case. <b>Each block builds on the last, so by the end you have walked the whole loop.</b> Missed a step? A ready file lets you pick up and carry on.</p>
     <div class="chain">
-      <div class="ch"><div class="n">BLOCK 1</div><b>Context</b><span>From M365 Copilot to a file in VS Code</span></div>
+      <div class="ch"><div class="n">BLOCK 1</div><b>Context engineering</b><span>From M365 Copilot to a file in VS Code</span></div>
       <div class="ch" style="--c:var(--p2)"><div class="n">BLOCK 2</div><b>Opportunity</b><span>Signals clustered, evidence scored</span></div>
       <div class="ch" style="--c:var(--p1)"><div class="n">BLOCK 3</div><b>PRD</b><span>Short, testable, reviewed</span></div>
       <div class="ch" style="--c:var(--p3)"><div class="n">BLOCK 4</div><b>Epic + stories</b><span>Created in Jira</span></div>
       <div class="ch" style="--c:var(--p4)"><div class="n">BLOCK 5</div><b>Ranked backlog</b><span>Scored, with a brief</span></div>
-      <div class="ch" style="--c:var(--p2)"><div class="n">BLOCK 6</div><b>Measurement plan</b><span>And your reusable kit</span></div>
+      <div class="ch" style="--c:var(--p2)"><div class="n">BLOCK 6</div><b>Measurement plan</b><span>And your kit: the builder mindset in practice</span></div>
     </div>
   </div>
 </section>
@@ -398,7 +412,7 @@ footer{color:var(--s4)}
         <thead><tr><th>Time</th><th>Block</th><th>Show</th><th>Do</th><th>You produce</th></tr></thead>
         <tbody>
           <tr><td class="t">09:30–09:50</td><td><b>Opening</b><br><span class="pill" style="--c:#22d3ee">The PM role</span></td><td>The PM role today: the loop and the four topics. Meet the case.</td><td>Open your workspace and run a quick setup check</td><td class="o">A ready workspace</td></tr>
-          <tr><td class="t">09:50–10:45</td><td><b>1 · Context</b><br><span class="pill" style="--c:#818cf8">Builder mindset</span></td><td>How Copilot reads files and instructions. Demo: from M365 Copilot to a context file in VS Code.</td><td>Write the case context to a file with M365 Copilot. Write your team's <code class="f">copilot-instructions.md</code>.</td><td class="o">Context folder + instructions file</td></tr>
+          <tr><td class="t">09:50–10:45</td><td><b>1 · Context engineering</b><br><span class="pill" style="--c:#818cf8">Builder mindset</span></td><td><b>Context engineering:</b> how Copilot reads files and instructions. Demo: from M365 Copilot to a context file in VS Code.</td><td>Write the case context to a file with M365 Copilot. Write your team's <code class="f">copilot-instructions.md</code>.</td><td class="o">Context folder + instructions file</td></tr>
           <tr class="brk-row"><td>10:45–11:00</td><td colspan="4">Break</td></tr>
           <tr><td class="t">11:00–12:05</td><td><b>2 · Discover &amp; test</b><br><span class="pill" style="--c:var(--p2)">Product Adjustments</span></td><td>From signal to opportunity; scoring evidence. Demo: cluster the signal pack.</td><td>Cluster the signals into themes, score the evidence, pick one opportunity, write a test hypothesis.</td><td class="o">Opportunity map + hypothesis</td></tr>
           <tr class="brk-row"><td>12:05–12:20</td><td colspan="4">Break</td></tr>
@@ -416,7 +430,7 @@ footer{color:var(--s4)}
           <tr class="brk-row"><td>10:50–11:05</td><td colspan="4">Break</td></tr>
           <tr><td class="t">11:05–12:05</td><td><b>5 · Sequence</b><br><span class="pill" style="--c:var(--p4)">Backlog Prioritization</span></td><td>The right framework for the question. Capacity split first. AI scores are opinion.</td><td>Clean a backlog export, score it with visible inputs, draft the stakeholder brief in M365 Copilot.</td><td class="o">Ranked backlog + brief</td></tr>
           <tr class="brk-row"><td>12:05–12:20</td><td colspan="4">Break</td></tr>
-          <tr><td class="t">12:20–13:05</td><td><b>6 · Measure &amp; package</b><br><span class="pill" style="--c:var(--p2)">Product Adjustments</span></td><td>Success and guardrail metrics. Closing the loop. Turning a workflow into a reusable prompt file.</td><td>Write the measurement plan. Save your best prompts as prompt files for your team.</td><td class="o">Measurement plan + your kit</td></tr>
+          <tr><td class="t">12:20–13:05</td><td><b>6 · Measure &amp; package</b><br><span class="pill" style="--c:var(--p2)">Product Adjustments</span> <span class="pill" style="--c:#818cf8">Builder mindset</span></td><td>Success and guardrail metrics. Closing the loop. <b>Builder mindset:</b> turning a workflow into a reusable prompt file.</td><td>Write the measurement plan. Save your best prompts as prompt files for your team.</td><td class="o">Measurement plan + your kit</td></tr>
           <tr><td class="t">13:05–13:30</td><td><b>Showcase</b></td><td>Two or three participants walk through their loop.</td><td>Commit to one real use at work</td><td class="o">Your commitment</td></tr>
         </tbody></table></div>
     </div>
@@ -430,7 +444,7 @@ footer{color:var(--s4)}
     <div class="box"><h3>Your product package</h3><p class="lead">The whole loop, done once, on the case.</p>
       <div class="obs"><span class="ob">✓ Context file</span><span class="ob">✓ Opportunity map + hypothesis</span><span class="ob">✓ Reviewed PRD</span><span class="ob">✓ Epic + stories in Jira</span><span class="ob">✓ Ranked backlog + stakeholder brief</span><span class="ob">✓ Measurement plan</span></div></div>
     <div class="box"><h3>Your reusable kit</h3><p class="lead">The same steps, ready for your real work.</p>
-      <div class="obs"><span class="ob k">✦ <code class="f">copilot-instructions.md</code> with your team's standard</span><span class="ob k">✦ One prompt file per topic</span><span class="ob k">✦ The 365 → VS Code context routine</span><span class="ob k">✦ The four human checks</span></div></div>
+      <div class="obs"><span class="ob k">✦ <code class="f">copilot-instructions.md</code> with your team's standard</span><span class="ob k">✦ One prompt file per topic</span><span class="ob k">✦ Your <b>context engineering</b> routine: 365 → VS Code</span><span class="ob k">✦ The four human checks</span></div></div>
   </div>
 </section>
 
